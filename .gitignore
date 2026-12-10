@@ -1,0 +1,19 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+data/final/
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large model files
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
